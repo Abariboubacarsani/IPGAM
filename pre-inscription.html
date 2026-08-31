@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pré-inscription en ligne — I.P.G.A.M Diffa</title>
+  <meta name="description" content="Formulaire de pré-inscription en ligne de l&#x27;I.P.G.A.M Diffa : informations personnelles, filière souhaitée et pièces du dossier." />
+  <meta property="og:title" content="Pré-inscription en ligne — I.P.G.A.M Diffa" />
+  <meta property="og:description" content="Formulaire de pré-inscription en ligne de l&#x27;I.P.G.A.M Diffa : informations personnelles, filière souhaitée et pièces du dossier." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="preinscription">
+  <div class="liquid-bg" aria-hidden="true">
+    <div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div>
+    <div class="blob-overlay"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="band"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="Logo de l'I.P.G.A.M Diffa" width="52" height="52" />
+        <span>
+          <span class="brand-name">I.P.G.A.M</span><br />
+          <span class="brand-tag">La promotion de l'excellence</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+            <a href="index.html" data-nav="accueil">Accueil</a>
+            <a href="filieres.html" data-nav="filieres">Filières</a>
+            <a href="frais.html" data-nav="frais">Frais</a>
+            <a href="a-propos.html" data-nav="apropos">À Propos</a>
+            <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-red" href="pre-inscription.html">S'inscrire en ligne</a>
+        <a class="btn btn-primary" href="paiement.html">Payer en ligne</a>
+        <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+    <div class="nav-mobile" aria-label="Menu mobile">
+      <ul>
+            <li><a href="index.html" data-nav="accueil">Accueil</a></li>
+            <li><a href="filieres.html" data-nav="filieres">Filières</a></li>
+            <li><a href="frais.html" data-nav="frais">Frais</a></li>
+            <li><a href="a-propos.html" data-nav="apropos">À Propos</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+        <li class="mobile-cta">
+          <a class="btn btn-red" href="pre-inscription.html">S'inscrire</a>
+          <a class="btn btn-primary" href="paiement.html">Payer</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Pré-inscription en ligne</h1>
+        <p>Remplissez le formulaire en 3 étapes. Vous recevrez une référence de dossier à présenter à l'institut.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container" style="max-width:760px">
+        <div class="alert alert-info" style="margin-bottom:20px">
+          Cette version fonctionne sans serveur : votre dossier est enregistré dans votre navigateur puis transmis
+          à l'institut via WhatsApp ou email.
+        </div>
+
+        <div class="steps" aria-hidden="true">
+          <div class="step done"></div><div class="step"></div><div class="step"></div>
+        </div>
+
+        <form class="form" id="pre-form" novalidate>
+          <fieldset data-step="1" style="border:0;padding:0;margin:0">
+            <h2 class="section-title" style="font-size:20px">1. Informations personnelles</h2>
+            <div class="row2" style="margin-top:14px">
+              <div class="field"><label for="p-nom">Nom *</label><input id="p-nom" name="nom" type="text" required minlength="2" /></div>
+              <div class="field"><label for="p-prenom">Prénom *</label><input id="p-prenom" name="prenom" type="text" required minlength="2" /></div>
+            </div>
+            <div class="row2" style="margin-top:16px">
+              <div class="field"><label for="p-naiss">Date de naissance *</label><input id="p-naiss" name="naissance" type="date" required /></div>
+              <div class="field"><label for="p-sexe">Sexe *</label>
+                <select id="p-sexe" name="sexe" required><option value="">Choisir…</option><option>Masculin</option><option>Féminin</option></select>
+              </div>
+            </div>
+            <div class="row2" style="margin-top:16px">
+              <div class="field"><label for="p-tel">Téléphone *</label><input id="p-tel" name="telephone" type="tel" required placeholder="96 41 23 44" /></div>
+              <div class="field"><label for="p-email">Email</label><input id="p-email" name="email" type="email" /></div>
+            </div>
+          </fieldset>
+
+          <fieldset data-step="2" class="hidden" style="border:0;padding:0;margin:0">
+            <h2 class="section-title" style="font-size:20px">2. Formation souhaitée</h2>
+            <div class="field" style="margin-top:14px">
+              <label for="p-filiere">Filière *</label>
+              <select id="p-filiere" name="filiere" required>
+                <option value="">Choisir une filière…</option>
+                  <option value="Bâtiment">Bâtiment (BÂT)</option>
+                  <option value="Plomberie">Plomberie (PB)</option>
+                  <option value="Mécanique et Réparation Auto">Mécanique et Réparation Auto (MRA)</option>
+                  <option value="Construction Métallique">Construction Métallique (CM)</option>
+                  <option value="Menuiserie Bois">Menuiserie Bois (MB)</option>
+                  <option value="Équipement et Installation Électrique">Équipement et Installation Électrique (EIE)</option>
+                  <option value="Comptabilité Informatique">Comptabilité Informatique (CI)</option>
+                  <option value="Économie Familiale">Économie Familiale (EF)</option>
+                  <option value="Employé de Commerce">Employé de Commerce (EC)</option>
+                  <option value="Employé de Banque">Employé de Banque (EB)</option>
+                  <option value="Informatique de Gestion">Informatique de Gestion (IG)</option>
+                  <option value="Secrétariat Informatique">Secrétariat Informatique (SI)</option>
+                  <option value="Transit Douane">Transit Douane (TD)</option>
+              </select>
+            </div>
+            <div class="row2" style="margin-top:16px">
+              <div class="field"><label for="p-niveau">Niveau visé *</label>
+                <select id="p-niveau" name="niveau" required>
+                  <option value="">Choisir…</option><option>CAP</option><option>BEP 1</option><option>BEP 2</option><option>DAP</option><option>BAC PRO</option>
+                </select>
+              </div>
+              <div class="field"><label for="p-diplome">Dernier diplôme obtenu *</label><input id="p-diplome" name="diplome" type="text" required /></div>
+            </div>
+            <div class="field" style="margin-top:16px"><label for="p-etab">Dernier établissement fréquenté</label><input id="p-etab" name="etablissement" type="text" /></div>
+          </fieldset>
+
+          <fieldset data-step="3" class="hidden" style="border:0;padding:0;margin:0">
+            <h2 class="section-title" style="font-size:20px">3. Pièces du dossier</h2>
+            <div class="card" style="margin-top:14px">
+              <h3 style="margin-top:0">Composition du dossier à déposer à l'institut</h3>
+              <ul class="list-check" style="margin-top:12px">
+                <li>Une demande manuscrite adressée au Directeur</li>
+                <li>Copie légalisée de l'acte de naissance</li>
+                <li>Copie légalisée du dernier diplôme ou bulletin</li>
+                <li>4 photos d'identité récentes</li>
+                <li>Frais d'inscription : 15 000 FCFA</li>
+              </ul>
+            </div>
+            <div class="field" style="margin-top:16px">
+              <label for="p-docs">Joindre vos documents (optionnel, non envoyé sur Internet)</label>
+              <input id="p-docs" name="documents" type="file" multiple accept="image/*,.pdf" />
+            </div>
+            <div class="field" style="margin-top:16px"><label for="p-note">Message complémentaire</label><textarea id="p-note" name="note" rows="4"></textarea></div>
+          </fieldset>
+
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+            <button class="btn btn-outline hidden" type="button" id="pre-prev">← Précédent</button>
+            <button class="btn btn-primary" type="button" id="pre-next">Suivant →</button>
+            <button class="btn btn-red hidden" type="submit" id="pre-submit">Envoyer ma pré-inscription</button>
+          </div>
+        </form>
+
+        <div class="alert alert-ok hidden" id="pre-success">
+          <h2 style="font-size:20px;margin-bottom:8px">Pré-inscription enregistrée ✅</h2>
+          <p style="margin:0">Votre référence de dossier : <strong id="pre-ref"></strong>. Conservez-la et présentez-la à l'institut.</p>
+          <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-primary" id="pre-whatsapp" href="#" target="_blank" rel="noopener">Transmettre par WhatsApp</a>
+            <a class="btn btn-outline" href="paiement.html">Payer les frais</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="band"></div>
+    <div class="container footer-grid">
+      <div>
+        <h4>I.P.G.A.M — Institut Privé de Génie Appliqué et de Management</h4>
+        <p style="font-size:14px;margin:0 0 8px">« La promotion de l'excellence » — Notre objectif = Votre réussite.</p>
+        <p style="font-size:14px;margin:0">Diffa, Quartier Château (Conseil Régional), Niger</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="filieres.html">Filières</a></li>
+            <li><a href="frais.html">Frais</a></li>
+            <li><a href="a-propos.html">À Propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          <li><a href="pre-inscription.html">Pré-inscription</a></li>
+          <li><a href="paiement.html">Paiement</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>(+227) 96 41 23 44</li>
+          <li>(+227) 91 58 76 26</li>
+          <li>(+227) 89 76 20 21</li>
+          <li><a href="mailto:institut.ipgam@gmail.com">institut.ipgam@gmail.com</a></li>
+          <li><a href="https://wa.me/22796412344" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      © <span data-year>2026</span> I.P.G.A.M Diffa — Tous droits réservés.
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>

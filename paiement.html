@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paiement en ligne AMANA / MyNita — I.P.G.A.M Diffa</title>
+  <meta name="description" content="Payez vos frais d&#x27;inscription et de scolarité de l&#x27;I.P.G.A.M Diffa via AMANA ou MyNita (mode démonstration)." />
+  <meta property="og:title" content="Paiement en ligne AMANA / MyNita — I.P.G.A.M Diffa" />
+  <meta property="og:description" content="Payez vos frais d&#x27;inscription et de scolarité de l&#x27;I.P.G.A.M Diffa via AMANA ou MyNita (mode démonstration)." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="paiement">
+  <div class="liquid-bg" aria-hidden="true">
+    <div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div>
+    <div class="blob-overlay"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="band"></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.jpg" alt="Logo de l'I.P.G.A.M Diffa" width="52" height="52" />
+        <span>
+          <span class="brand-name">I.P.G.A.M</span><br />
+          <span class="brand-tag">La promotion de l'excellence</span>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+            <a href="index.html" data-nav="accueil">Accueil</a>
+            <a href="filieres.html" data-nav="filieres">Filières</a>
+            <a href="frais.html" data-nav="frais">Frais</a>
+            <a href="a-propos.html" data-nav="apropos">À Propos</a>
+            <a href="contact.html" data-nav="contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-red" href="pre-inscription.html">S'inscrire en ligne</a>
+        <a class="btn btn-primary" href="paiement.html">Payer en ligne</a>
+        <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+    <div class="nav-mobile" aria-label="Menu mobile">
+      <ul>
+            <li><a href="index.html" data-nav="accueil">Accueil</a></li>
+            <li><a href="filieres.html" data-nav="filieres">Filières</a></li>
+            <li><a href="frais.html" data-nav="frais">Frais</a></li>
+            <li><a href="a-propos.html" data-nav="apropos">À Propos</a></li>
+            <li><a href="contact.html" data-nav="contact">Contact</a></li>
+        <li class="mobile-cta">
+          <a class="btn btn-red" href="pre-inscription.html">S'inscrire</a>
+          <a class="btn btn-primary" href="paiement.html">Payer</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Payer en ligne</h1>
+        <p>Réglez vos frais d'inscription ou de scolarité via AMANA ou MyNita.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="container" style="max-width:700px">
+        <div class="alert alert-warn" style="margin-bottom:20px">
+          <strong>Mode démonstration.</strong> Les contrats marchands AMANA / MyNita ne sont pas encore actifs :
+          aucun argent n'est réellement débité. Le parcours est prêt à être branché aux vraies API.
+        </div>
+
+        <form class="form" id="pay-form" novalidate>
+          <div>
+            <label style="font-size:13px;font-weight:600;display:block;margin-bottom:8px">Opérateur de paiement *</label>
+            <div class="op-choice">
+              <button class="op" type="button" data-op="amana" aria-pressed="false"><strong>AMANA</strong><span>Paiement mobile AMANA</span></button>
+              <button class="op" type="button" data-op="mynita" aria-pressed="false"><strong>MyNita</strong><span>Portefeuille MyNita</span></button>
+            </div>
+            <span class="error" id="op-error" style="color:var(--red);font-size:12px"></span>
+          </div>
+
+          <div class="field"><label for="pay-etudiant">Nom de l'étudiant *</label><input id="pay-etudiant" name="etudiant" type="text" required minlength="2" /></div>
+          <div class="row2">
+            <div class="field"><label for="pay-tel">Numéro de téléphone *</label><input id="pay-tel" name="telephone" type="tel" required placeholder="96 41 23 44" /></div>
+            <div class="field"><label for="pay-montant">Montant (FCFA) *</label><input id="pay-montant" name="montant" type="number" min="1000" step="500" required value="15000" /></div>
+          </div>
+          <div class="field">
+            <label for="pay-objet">Objet du paiement *</label>
+            <select id="pay-objet" name="objet" required>
+              <option value="">Choisir…</option>
+              <option>Frais d'inscription (15 000 FCFA)</option>
+              <option>Scolarité — 1ère tranche</option>
+              <option>Scolarité — tranche suivante</option>
+              <option>Paiement intégral</option>
+            </select>
+          </div>
+          <button class="btn btn-red" id="pay-submit" type="submit">Payer maintenant</button>
+        </form>
+
+        <div class="alert alert-ok hidden" id="pay-success">
+          <h2 style="font-size:20px;margin-bottom:8px">Paiement confirmé (simulation) ✅</h2>
+          <p style="margin:0">Référence : <strong id="pay-ref"></strong></p>
+          <p style="margin:6px 0 0" id="pay-recap"></p>
+          <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+            <a class="btn btn-primary" href="index.html">Retour à l'accueil</a>
+            <a class="btn btn-outline" href="contact.html">Contacter l'institut</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="band"></div>
+    <div class="container footer-grid">
+      <div>
+        <h4>I.P.G.A.M — Institut Privé de Génie Appliqué et de Management</h4>
+        <p style="font-size:14px;margin:0 0 8px">« La promotion de l'excellence » — Notre objectif = Votre réussite.</p>
+        <p style="font-size:14px;margin:0">Diffa, Quartier Château (Conseil Régional), Niger</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="filieres.html">Filières</a></li>
+            <li><a href="frais.html">Frais</a></li>
+            <li><a href="a-propos.html">À Propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          <li><a href="pre-inscription.html">Pré-inscription</a></li>
+          <li><a href="paiement.html">Paiement</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>(+227) 96 41 23 44</li>
+          <li>(+227) 91 58 76 26</li>
+          <li>(+227) 89 76 20 21</li>
+          <li><a href="mailto:institut.ipgam@gmail.com">institut.ipgam@gmail.com</a></li>
+          <li><a href="https://wa.me/22796412344" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      © <span data-year>2026</span> I.P.G.A.M Diffa — Tous droits réservés.
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+</body>
+</html>
